@@ -1,3 +1,2 @@
-# Add README Later
-
-**Read `GUIDELINES.md` for the rules and style guide for coding**
+## Description ##
+This is the GitHub repository for SuperSAT's satellite code in the MIT BWSI "Build a Cubesat Challenge" (2026 - 2027).
