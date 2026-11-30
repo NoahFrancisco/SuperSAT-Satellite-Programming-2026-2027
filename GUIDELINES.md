@@ -3,7 +3,7 @@
 ## Python
 
 ### Rules:
-1. Set a defined upper bound for loops
+1. Set a defined upper bound for loops (this is primarily for programs running in space, infinite loops on ground-based systems are allowed)
 2. Assign functions a specific purpose (each function should only do one thing)
 3. Define variables at the smallest possible level of scope
 4. Only make variables mutable if necessary
