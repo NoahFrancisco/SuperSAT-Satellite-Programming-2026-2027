@@ -10,6 +10,12 @@
 5. Do NOT abbreviate variable names (even with long variable names)
 6. Make control flow readable (don't use recursion and limit nesting less than four levels)
 7. Test all functions extensively that have a return type
+8. All independently executed scripts must use the following:
+   
+```
+if __name__ == "__main__":
+  main()
+```
 
 ### Style Guide:
 1. Use camel case for mutable variables (ex: thisIsAMutableVariable)
